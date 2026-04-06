@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amibio fuels.in/sitemap.xml

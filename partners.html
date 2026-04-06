@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Partners – AMI Bio Fuels | Strategic Collaborations</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="loader"><div class="loader-inner"><div class="loader-logo">AMI</div><div class="loader-subtitle">BIO FUELS</div><div class="loader-bar"><div class="loader-fill"></div></div></div></div>
+<canvas id="particles-canvas"></canvas>
+<div id="header"></div>
+
+<section class="page-hero">
+  <div class="page-hero-bg"><img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=1400&q=70" alt="Partners" /></div>
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>→</span> Partners</div>
+    <h1>Strategic <span class="gradient-text">Partners</span></h1>
+    <p>Building the sustainable energy ecosystem through meaningful collaborations and strategic alliances.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="two-col">
+      <div class="col-text scroll-reveal slide-left">
+        <div class="section-tag">Our Ecosystem</div>
+        <h2 class="section-title">Stronger Together, <span class="gradient-text">Greener Together</span></h2>
+        <p>AMI Bio Fuels builds long-term strategic partnerships with raw material suppliers, logistics partners, technology providers, and energy sector stakeholders. Our collaborative approach ensures supply chain resilience and product quality consistency.</p>
+        <div class="feature-list" style="margin-top:32px;">
+          <div class="feature-item"><div class="fi-icon">🌾</div><div><h4>Agri-waste Aggregators</h4><p>Strategic relationships with agricultural cooperatives and waste aggregators across Odisha ensure year-round raw material supply.</p></div></div>
+          <div class="feature-item"><div class="fi-icon">🏭</div><div><h4>Machinery Suppliers</h4><p>Partnerships with leading briquetting machinery manufacturers for equipment servicing, upgrades, and capacity expansion.</p></div></div>
+          <div class="feature-item"><div class="fi-icon">🚚</div><div><h4>Logistics Partners</h4><p>Tie-ups with freight forwarders, shipping lines, and domestic transport companies ensure timely delivery across India and overseas.</p></div></div>
+          <div class="feature-item"><div class="fi-icon">🏛️</div><div><h4>Government & Industry Bodies</h4><p>Engagement with MNRE, Odisha State Government, and industry associations for regulatory compliance and policy advocacy.</p></div></div>
+        </div>
+      </div>
+      <div class="col-visual scroll-reveal slide-right">
+        <div class="img-frame" style="margin-bottom:24px;">
+          <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=600&q=70" alt="Partnership" />
+        </div>
+        <div style="background:linear-gradient(135deg,var(--blue-deep),var(--blue-mid)); border-radius:var(--radius); padding:32px; color:var(--white); text-align:center;">
+          <div style="font-size:2.5rem; margin-bottom:16px;">🤝</div>
+          <h3 style="font-family:var(--font-heading); font-size:1.3rem; font-weight:700; margin-bottom:10px;">Become a Partner</h3>
+          <p style="font-size:0.9rem; color:rgba(255,255,255,0.75); line-height:1.7; margin-bottom:24px;">We're always looking for partners who share our commitment to clean, sustainable energy. Let's build the future together.</p>
+          <a href="contact.html" class="btn-ghost" style="display:inline-block;">Get In Touch</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Partner types -->
+<section class="section" style="background:var(--off-white);">
+  <div class="container">
+    <div class="section-header scroll-reveal">
+      <div class="section-tag">Partnership Models</div>
+      <h2 class="section-title">How We <span class="gradient-text">Collaborate</span></h2>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card scroll-reveal"><div class="cert-icon">🔗</div><h3>Supply Chain Partners</h3><p>Raw material suppliers, logistics providers, and warehousing partners who form the backbone of our production chain.</p></div>
+      <div class="cert-card scroll-reveal"><div class="cert-icon">📊</div><h3>Distribution Partners</h3><p>Regional distributors and dealers who extend our reach across India's industrial heartlands.</p></div>
+      <div class="cert-card scroll-reveal"><div class="cert-icon">🌍</div><h3>Export Partners</h3><p>International trading houses, freight forwarders, and importers who help us serve global markets.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer id="footer"></footer>
+<button id="backToTop">↑</button>
+<script src="script.js"></script>
+<script>
+  // Load Header
+  fetch('global/header.html')
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById('header').innerHTML = data;
+    });
+
+  // Load Footer
+  fetch('global/footer.html')
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById('footer').innerHTML = data;
+    });
+    </script>
+</body>
+</html>

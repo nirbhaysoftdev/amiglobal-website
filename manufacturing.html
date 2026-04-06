@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manufacturing – AMI Bio Fuels | 12,000 MT Capacity, Cuttack Odisha</title>
+  <meta name="description" content="AMI Bio Fuels operates a state-of-the-art manufacturing facility in Cuttack, Odisha with 12,000 MT annual capacity, scalable to 24,000 MT." />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .process-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; position: relative; }
+    .process-steps::before { content:''; position:absolute; top:60px; left:10%; right:10%; height:2px; background:linear-gradient(90deg, var(--blue-mid), var(--blue-bright)); z-index:0; }
+    .process-step { position:relative; z-index:1; text-align:center; }
+    .step-circle { width:80px; height:80px; border-radius:50%; background:linear-gradient(135deg,var(--blue-deep),var(--blue-mid)); display:flex; align-items:center; justify-content:center; margin:0 auto 20px; font-size:1.8rem; box-shadow:0 8px 30px var(--blue-glow); border:3px solid var(--white); }
+    .step-num { position:absolute; top:-8px; right:calc(50% - 48px); background:var(--blue-bright); color:var(--white); width:22px; height:22px; border-radius:50%; font-size:0.7rem; font-weight:800; display:flex; align-items:center; justify-content:center; }
+    .step-title { font-family:var(--font-heading); font-size:1rem; font-weight:700; color:var(--text-dark); margin-bottom:8px; }
+    .step-desc { font-size:0.85rem; color:var(--text-mid); line-height:1.6; }
+    .capacity-bar-wrap { margin-top:20px; }
+    .cap-label { display:flex; justify-content:space-between; font-size:0.85rem; font-weight:700; color:var(--text-mid); margin-bottom:8px; }
+    .cap-bar { height:12px; background:rgba(0,82,204,0.1); border-radius:6px; overflow:hidden; }
+    .cap-fill { height:100%; background:linear-gradient(90deg,var(--blue-mid),var(--blue-bright)); border-radius:6px; transition:width 1.5s ease; width:0; }
+    @media(max-width:768px){.process-steps{grid-template-columns:repeat(2,1fr);}.process-steps::before{display:none;}}
+  </style>
+</head>
+<body>
+<div id="loader"><div class="loader-inner"><div class="loader-logo">AMI</div><div class="loader-subtitle">BIO FUELS</div><div class="loader-bar"><div class="loader-fill"></div></div></div></div>
+<canvas id="particles-canvas"></canvas>
+<div id="header"></div>
+<section class="page-hero">
+  <div class="page-hero-bg"><img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1400&q=70" alt="Manufacturing" /></div>
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>→</span> Manufacturing</div>
+    <h1>World-Class <span class="gradient-text">Manufacturing</span></h1>
+    <p>State-of-the-art production facility in Cuttack, Odisha — built for scale, efficiency, and sustainability.</p>
+  </div>
+</section>
+
+<!-- Facility Overview -->
+<section class="section">
+  <div class="container">
+    <div class="two-col">
+      <div class="col-text scroll-reveal slide-left">
+        <div class="section-tag">Our Facility</div>
+        <h2 class="section-title">Production Hub in <span class="gradient-text">Cuttack, Odisha</span></h2>
+        <p>Our manufacturing facility is strategically situated in Cuttack, Odisha — at the heart of India's richest agro-waste producing region. The proximity to raw material sources dramatically reduces input costs while ensuring a year-round supply of quality biomass.</p>
+        <p>The facility is equipped with modern briquetting machinery, quality control labs, and efficient logistics infrastructure — ensuring consistent product quality at every batch.</p>
+        <div class="capacity-bar-wrap scroll-reveal">
+          <div class="cap-label"><span>Current Capacity</span><span>12,000 MT/year</span></div>
+          <div class="cap-bar"><div class="cap-fill" data-width="50" style="width:0%"></div></div>
+        </div>
+        <div class="capacity-bar-wrap scroll-reveal" style="margin-top:16px;">
+          <div class="cap-label"><span>Scalable to</span><span>24,000 MT/year</span></div>
+          <div class="cap-bar"><div class="cap-fill" data-width="100" style="width:0%"></div></div>
+        </div>
+        <a href="contact.html" class="btn-primary mt-2">Schedule a Visit</a>
+      </div>
+      <div class="col-visual scroll-reveal slide-right">
+        <div class="img-frame">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=700&q=80" alt="Manufacturing facility" />
+          <div class="img-badge"><div class="badge-num">12K</div><div class="badge-label">MT Annual Capacity</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="stats-section">
+  <div class="stats-bg"><img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=1400&q=70" alt="Industrial" /><div class="stats-overlay"></div></div>
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-card scroll-reveal"><div class="stat-num" data-target="12000">0</div><div class="stat-unit">MT</div><div class="stat-label">Current Annual Capacity</div></div>
+      <div class="stat-card scroll-reveal"><div class="stat-num" data-target="24000">0</div><div class="stat-unit">MT</div><div class="stat-label">Scalable Capacity</div></div>
+      <div class="stat-card scroll-reveal"><div class="stat-num" data-target="100">0</div><div class="stat-unit">%</div><div class="stat-label">Agro-waste Raw Material</div></div>
+      <div class="stat-card scroll-reveal"><div class="stat-num" data-target="0">0</div><div class="stat-unit">SO₂</div><div class="stat-label">Sulphur Emissions</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Process Steps -->
+<section class="section" style="background:var(--off-white);">
+  <div class="container">
+    <div class="section-header scroll-reveal">
+      <div class="section-tag">How We Make It</div>
+      <h2 class="section-title">The <span class="gradient-text">Manufacturing Process</span></h2>
+      <p class="section-sub">From raw agro-waste to premium bio-mass briquettes — a clean, precise, and sustainable production cycle.</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step scroll-reveal">
+        <div class="step-circle"><span>🌾</span><div class="step-num">1</div></div>
+        <div class="step-title">Raw Material Collection</div>
+        <div class="step-desc">Agro-waste (rice husk, sugarcane bagasse, groundnut shells) sourced from local farms in Odisha.</div>
+      </div>
+      <div class="process-step scroll-reveal">
+        <div class="step-circle"><span>🔄</span><div class="step-num">2</div></div>
+        <div class="step-title">Drying & Processing</div>
+        <div class="step-desc">Raw material is dried to optimal moisture levels using industrial dryers for maximum energy efficiency.</div>
+      </div>
+      <div class="process-step scroll-reveal">
+        <div class="step-circle"><span>⚙️</span><div class="step-num">3</div></div>
+        <div class="step-title">Briquetting & Forming</div>
+        <div class="step-desc">High-pressure briquetting machines compress the biomass into cylindrical shapes (90mm & 60mm) without additives.</div>
+      </div>
+      <div class="process-step scroll-reveal">
+        <div class="step-circle"><span>✅</span><div class="step-num">4</div></div>
+        <div class="step-title">Quality Control & Dispatch</div>
+        <div class="step-desc">Every batch is tested for calorific value, moisture content, and ash content before packaging and shipment.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Location highlight -->
+<section class="section">
+  <div class="container">
+    <div class="two-col reverse">
+      <div class="col-visual scroll-reveal slide-left">
+        <div class="img-frame">
+          <img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=700&q=80" alt="Odisha landscape" />
+        </div>
+      </div>
+      <div class="col-text scroll-reveal slide-right">
+        <div class="section-tag">Strategic Location</div>
+        <h2 class="section-title">Why <span class="gradient-text">Cuttack, Odisha?</span></h2>
+        <div class="feature-list">
+          <div class="feature-item"><div class="fi-icon">🌾</div><div><h4>Agro-waste Abundance</h4><p>Odisha is among India's top agricultural states, providing an uninterrupted supply of quality biomass feedstock.</p></div></div>
+          <div class="feature-item"><div class="fi-icon">🚢</div><div><h4>Logistics Advantage</h4><p>Proximity to Paradip Port enables seamless export operations. Well-connected rail and road networks for domestic distribution.</p></div></div>
+          <div class="feature-item"><div class="fi-icon">💼</div><div><h4>Industrial Ecosystem</h4><p>Cuttack is surrounded by major steel and industrial clients, reducing last-mile delivery costs significantly.</p></div></div>
+          <div class="feature-item"><div class="fi-icon">🏛️</div><div><h4>Government Support</h4><p>Odisha's proactive industrial policy provides strong support for green energy manufacturers.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="footer"></footer>
+<button id="backToTop">↑</button>
+<script src="script.js">
+  // Load Header
+  fetch('global/header.html')
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById('header').innerHTML = data;
+    });
+
+  // Load Footer
+  fetch('global/footer.html')
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById('footer').innerHTML = data;
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exports – AMI Bio Fuels | International Markets</title>
+  <meta name="description" content="AMI Bio Fuels exports bio-mass briquettes and industrial products to international markets. Export-ready with full logistics support from Paradip Port." />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="loader"><div class="loader-inner"><div class="loader-logo">AMI</div><div class="loader-subtitle">BIO FUELS</div><div class="loader-bar"><div class="loader-fill"></div></div></div></div>
+<canvas id="particles-canvas"></canvas>
+<div id="header"></div>
+
+<section class="page-hero">
+  <div class="page-hero-bg"><img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=1400&q=70" alt="Exports" /></div>
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>→</span> Exports</div>
+    <h1>Global <span class="gradient-text">Exports</span></h1>
+    <p>AMI Bio Fuels delivers clean energy products to international markets with world-class logistics and full export documentation.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="two-col">
+      <div class="col-text scroll-reveal slide-left">
+        <div class="section-tag">Export Markets</div>
+        <h2 class="section-title">Taking Indian Biomass <span class="gradient-text">Global</span></h2>
+        <p>With proximity to Paradip Port — one of India's most active sea ports — AMI Bio Fuels is optimally positioned for international shipments. We handle all aspects of the export process, from quality certification to customs documentation and freight arrangements.</p>
+        <p>Our bio-mass briquettes meet international quality standards and are suitable for export to the EU, Southeast Asia, Middle East, and other markets where clean energy compliance is mandatory.</p>
+        <div class="feature-list" style="margin-top:32px;">
+          <div class="feature-item"><div class="fi-icon">🚢</div><div><h4>Port Access</h4><p>Direct access to Paradip Port for sea freight. Cost-effective and reliable shipping lanes.</p></div></div>
+          <div class="feature-item"><div class="fi-icon">📋</div><div><h4>Full Documentation</h4><p>Complete export documentation: Certificate of Origin, Phytosanitary Certificate, Quality Reports, and BoL.</p></div></div>
+          <div class="feature-item"><div class="fi-icon">🌍</div><div><h4>Multiple Markets</h4><p>Serving clients in Southeast Asia, the Middle East, and European markets with sustainable biomass energy.</p></div></div>
+        </div>
+      </div>
+      <div class="col-visual scroll-reveal slide-right">
+        <div class="img-frame">
+          <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=700&q=80" alt="Export shipping" />
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:24px;">
+          <div class="cert-card" style="padding:24px;"><div class="cert-icon" style="font-size:2rem;">🌏</div><h3 style="font-size:1rem;">SE Asia</h3><p style="font-size:0.85rem;">Growing clean energy market</p></div>
+          <div class="cert-card" style="padding:24px;"><div class="cert-icon" style="font-size:2rem;">🌍</div><h3 style="font-size:1rem;">Middle East</h3><p style="font-size:0.85rem;">Industrial fuel transition</p></div>
+          <div class="cert-card" style="padding:24px;"><div class="cert-icon" style="font-size:2rem;">🇪🇺</div><h3 style="font-size:1rem;">Europe</h3><p style="font-size:0.85rem;">EU renewable mandates</p></div>
+          <div class="cert-card" style="padding:24px;"><div class="cert-icon" style="font-size:2rem;">📦</div><h3 style="font-size:1rem;">More Markets</h3><p style="font-size:0.85rem;">Actively expanding</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section scroll-reveal">
+  <div class="cta-bg"><img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=1400&q=70" alt="Energy" /><div class="cta-overlay"></div></div>
+  <div class="container"><div class="cta-content">
+    <h2>Looking to <span class="gradient-text">Import from India?</span></h2>
+    <p>Get in touch with our export team for pricing, samples, and logistics arrangements.</p>
+    <div class="cta-actions"><a href="contact.html" class="btn-primary">Contact Export Team</a></div>
+  </div></div>
+</section>
+
+<div id="footer"></div>
+
+<button id="backToTop">↑</button>
+<script src="script.js"></script>
+<script>
+  // Load Header
+  fetch('global/header.html')
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById('header').innerHTML = data;
+    });
+
+  // Load Footer
+  fetch('global/footer.html')
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById('footer').innerHTML = data;
+    });
+</script>
+</body>
+</html>

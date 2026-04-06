@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Locations – AMI Bio Fuels | Office & Factory Locations</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="loader"><div class="loader-inner"><div class="loader-logo">AMI</div><div class="loader-subtitle">BIO FUELS</div><div class="loader-bar"><div class="loader-fill"></div></div></div></div>
+<canvas id="particles-canvas"></canvas>
+<div id="header"></div>
+
+<section class="page-hero">
+  <div class="page-hero-bg"><img src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=1400&q=70" alt="Locations" /></div>
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>→</span> Locations</div>
+    <h1>Our <span class="gradient-text">Locations</span></h1>
+    <p>Offices, factories, and supply points strategically positioned across India.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header scroll-reveal">
+      <div class="section-tag">Where We Operate</div>
+      <h2 class="section-title">Office & <span class="gradient-text">Factory Locations</span></h2>
+    </div>
+    <div class="location-grid">
+      <div class="location-card scroll-reveal">
+        <div class="location-card-img"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&q=70" alt="Manufacturing Plant" /></div>
+        <div class="location-card-body">
+          <div class="location-tag">Manufacturing Facility</div>
+          <h3>Bio-mass Briquette Plant — Cuttack, Odisha</h3>
+          <p>Our primary production facility for bio-mass briquettes. Equipped with industrial briquetting machines, quality control labs, and warehouse facilities. Annual capacity: 12,000 MT (scalable to 24,000 MT).</p>
+          <p style="margin-top:12px; color:var(--text-light); font-size:0.85rem;">📍 Cuttack Industrial Area, Odisha, India</p>
+        </div>
+      </div>
+      <div class="location-card scroll-reveal">
+        <div class="location-card-img"><img src="https://images.unsplash.com/photo-1565608438257-fac3c27bdbf4?w=600&q=70" alt="Pipes factory" /></div>
+        <div class="location-card-body">
+          <div class="location-tag">Manufacturing Facility</div>
+          <h3>Lancing Pipes & Cylinders — Ami Enterprises Pvt. Ltd.</h3>
+          <p>Group manufacturing unit producing precision lancing pipes and high-pressure cylinders. Fully equipped laboratory for quality testing to IS/BS/ASTM standards.</p>
+          <p style="margin-top:12px; color:var(--text-light); font-size:0.85rem;">📍 India (Multiple Locations)</p>
+        </div>
+      </div>
+      <div class="location-card scroll-reveal">
+        <div class="location-card-img"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=70" alt="Corporate office" /></div>
+        <div class="location-card-body">
+          <div class="location-tag">Corporate Office</div>
+          <h3>Ami Group Headquarters</h3>
+          <p>The corporate headquarters of the Ami Group of Companies, overseeing all business verticals including AMI Bio Fuels, Ami Enterprises, Ami Pipes, Ami Cylinders, and Zatakia Commercial Corporation.</p>
+          <p style="margin-top:12px; color:var(--text-light); font-size:0.85rem;">🌐 <a href="https://amiglobal.in" target="_blank" style="color:var(--blue-mid);">amiglobal.in</a></p>
+        </div>
+      </div>
+      <div class="location-card scroll-reveal">
+        <div class="location-card-img"><img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=600&q=70" alt="Paradip Port" /></div>
+        <div class="location-card-body">
+          <div class="location-tag">Export Gateway</div>
+          <h3>Paradip Port, Odisha — Export Hub</h3>
+          <p>Our export operations are facilitated through Paradip Port, one of India's premier sea ports. Proximity to the port gives us a significant advantage in timely international deliveries at competitive freight costs.</p>
+          <p style="margin-top:12px; color:var(--text-light); font-size:0.85rem;">📍 Paradip, Jagatsinghpur District, Odisha</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="map-container scroll-reveal">
+      <iframe src="https://maps.google.com/maps?q=Cuttack+Industrial+Area,+Odisha&z=10&output=embed" allowfullscreen loading="lazy" title="AMI Bio Fuels Cuttack Location"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer id="footer"></footer>
+<button id="backToTop">↑</button>
+
+<script src="script.js">
+  // Load Header
+  fetch('global/header.html')
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById('header').innerHTML = data;
+    });
+
+  // Load Footer
+  fetch('global/footer.html')
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById('footer').innerHTML = data;
+    });
+</script>
+</body>
+</html>

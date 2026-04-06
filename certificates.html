@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certificates – AMI Bio Fuels | Quality Certifications</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="loader"><div class="loader-inner"><div class="loader-logo">AMI</div><div class="loader-subtitle">BIO FUELS</div><div class="loader-bar"><div class="loader-fill"></div></div></div></div>
+<canvas id="particles-canvas"></canvas>
+<div id="header"></div>
+
+<section class="page-hero">
+  <div class="page-hero-bg"><img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1400&q=70" alt="Certificates" /></div>
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>→</span> Certificates</div>
+    <h1>Our <span class="gradient-text">Certifications</span></h1>
+    <p>Quality assurance backed by nationally and internationally recognized certifications.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header scroll-reveal">
+      <div class="section-tag">Bureau Certificates</div>
+      <h2 class="section-title">Standards & <span class="gradient-text">Compliance</span></h2>
+    </div>
+    <div class="cert-grid">
+      <div class="cert-card scroll-reveal"><div class="cert-icon">🏛️</div><h3>Bureau of Indian Standards (BIS)</h3><p>Our products are certified under BIS standards ensuring compliance with Indian quality mandates for industrial manufacturing.</p></div>
+      <div class="cert-card scroll-reveal"><div class="cert-icon">🌍</div><h3>ISO Quality Standards</h3><p>Adherence to ISO quality management frameworks ensuring consistent product quality and process reliability across all batches.</p></div>
+      <div class="cert-card scroll-reveal"><div class="cert-icon">📜</div><h3>ASTM International Standards</h3><p>Products manufactured and tested to ASTM standards, making them suitable for international markets and export applications.</p></div>
+      <div class="cert-card scroll-reveal"><div class="cert-icon">🇬🇧</div><h3>British Standards (BS)</h3><p>Adherence to BS standards for select product lines, enabling supply to UK and Commonwealth market clients.</p></div>
+      <div class="cert-card scroll-reveal"><div class="cert-icon">🌿</div><h3>Environmental Compliance</h3><p>Certified compliance with Indian environmental regulations for biomass manufacturing and zero-waste production standards.</p></div>
+      <div class="cert-card scroll-reveal"><div class="cert-icon">🔬</div><h3>Laboratory Test Reports</h3><p>In-house and third-party lab testing for every batch — calorific value, moisture content, ash percentage, and sulphur content.</p></div>
+    </div>
+    <div style="background:var(--blue-light); border-radius:var(--radius); padding:40px; margin-top:60px; display:flex; gap:32px; align-items:center; flex-wrap:wrap;" class="scroll-reveal">
+      <div style="font-size:3rem;">📋</div>
+      <div style="flex:1; min-width:250px;">
+        <h3 style="font-family:var(--font-heading); font-size:1.3rem; color:var(--text-dark); margin-bottom:8px;">Request Certificate Copies</h3>
+        <p style="color:var(--text-mid); font-size:0.95rem; line-height:1.7;">Verified copies of all certificates are available upon request for qualified buyers, importers, and regulatory authorities.</p>
+      </div>
+      <a href="contact.html" class="btn-primary" style="white-space:nowrap;">Request Now</a>
+    </div>
+  </div>
+</section>
+
+<div id="footer"></div>
+<button id="backToTop">↑</button>
+<script src="script.js"></script>
+<script>
+  // Load Header
+  fetch('global/header.html')
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById('header').innerHTML = data;
+    });
+
+  // Load Footer
+  fetch('global/footer.html')
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById('footer').innerHTML = data;
+    });
+    </script>
+</body>
+</html>

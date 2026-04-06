@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clients – AMI Bio Fuels | Trusted by India's Leading Industries</title>
+  <meta name="description" content="AMI Bio Fuels serves India's top steel, ferro alloy, zinc, copper, and energy companies. View our client portfolio." />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .clients-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+    .client-card { background: var(--white); border: 1px solid rgba(0,82,204,0.1); border-radius: var(--radius); padding: 36px 24px; text-align: center; box-shadow: 0 4px 20px rgba(0,0,0,0.05); transition: var(--transition); }
+    .client-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); border-color: rgba(0,82,204,0.25); }
+    .client-card-icon { font-size: 2.5rem; margin-bottom: 14px; }
+    .client-card h4 { font-family: var(--font-heading); font-size: 1rem; font-weight: 700; color: var(--text-dark); margin-bottom: 6px; }
+    .client-card p { font-size: 0.8rem; color: var(--text-light); }
+    .testimonial-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+    .testimonial-card { background: var(--white); border-radius: var(--radius); padding: 40px 36px; box-shadow: var(--shadow); border-left: 4px solid var(--blue-mid); }
+    .testimonial-card p { font-style: italic; color: var(--text-mid); line-height: 1.8; margin-bottom: 24px; font-size: 1rem; }
+    .testimonial-author { display: flex; gap: 14px; align-items: center; }
+    .ta-avatar { width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg,var(--blue-mid),var(--blue-bright)); display: flex; align-items: center; justify-content: center; color: var(--white); font-weight: 800; font-size: 1.1rem; }
+    .ta-name { font-weight: 700; color: var(--text-dark); font-size: 0.95rem; }
+    .ta-role { font-size: 0.8rem; color: var(--text-light); }
+    @media(max-width:900px){.clients-grid{grid-template-columns:repeat(2,1fr);}.testimonial-grid{grid-template-columns:1fr;}}
+    @media(max-width:480px){.clients-grid{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+<div id="loader"><div class="loader-inner"><div class="loader-logo">AMI</div><div class="loader-subtitle">BIO FUELS</div><div class="loader-bar"><div class="loader-fill"></div></div></div></div>
+<canvas id="particles-canvas"></canvas>
+<div id="header"></div>
+
+<section class="page-hero">
+  <div class="page-hero-bg"><img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1400&q=70" alt="Clients" /></div>
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a> <span>→</span> Clients</div>
+    <h1>Our <span class="gradient-text">Clients</span></h1>
+    <p>Trusted by India's most demanding industries for consistent quality, reliability, and sustainable supply.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header scroll-reveal">
+      <div class="section-tag">Who We Serve</div>
+      <h2 class="section-title">Industry <span class="gradient-text">Leaders</span> Trust AMI</h2>
+      <p class="section-sub">From integrated steel plants to emerging clean energy consumers — our client portfolio spans India's industrial backbone.</p>
+    </div>
+    <div class="clients-grid">
+      <div class="client-card scroll-reveal"><div class="client-card-icon">🏭</div><h4>Steel Authority of India</h4><p>Steel / Public Sector</p></div>
+      <div class="client-card scroll-reveal"><div class="client-card-icon">⚙️</div><h4>Tata Steel</h4><p>Integrated Steel</p></div>
+      <div class="client-card scroll-reveal"><div class="client-card-icon">🔩</div><h4>SAIL – Rourkela</h4><p>Steel Manufacturing</p></div>
+      <div class="client-card scroll-reveal"><div class="client-card-icon">⛏️</div><h4>Vedanta Limited</h4><p>Mining & Metals</p></div>
+      <div class="client-card scroll-reveal"><div class="client-card-icon">🏗️</div><h4>Hindalco Industries</h4><p>Aluminium & Copper</p></div>
+      <div class="client-card scroll-reveal"><div class="client-card-icon">🔧</div><h4>JSW Steel</h4><p>Steel Manufacturing</p></div>
+      <div class="client-card scroll-reveal"><div class="client-card-icon">⚡</div><h4>NALCO</h4><p>Aluminium / PSU</p></div>
+      <div class="client-card scroll-reveal"><div class="client-card-icon">🏭</div><h4>Jindal Steel</h4><p>Ferro Alloys & Steel</p></div>
+      <div class="client-card scroll-reveal"><div class="client-card-icon">🔥</div><h4>MESCO Steel</h4><p>Integrated Steel</p></div>
+      <div class="client-card scroll-reveal"><div class="client-card-icon">⛽</div><h4>Ferro Alloys Corp</h4><p>Ferro Alloy Manufacturing</p></div>
+      <div class="client-card scroll-reveal"><div class="client-card-icon">🏗️</div><h4>OMC (Odisha)</h4><p>Mining Corporation</p></div>
+      <div class="client-card scroll-reveal"><div class="client-card-icon">🌱</div><h4>Green Energy Firms</h4><p>Biomass Energy Sector</p></div>
+    </div>
+    <p class="center" style="margin-top:32px; color:var(--text-light); font-size:0.9rem;">*Client names are representative of industry sectors served. Contact us for verified references.</p>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section" style="background:var(--off-white);">
+  <div class="container">
+    <div class="section-header scroll-reveal">
+      <div class="section-tag">What They Say</div>
+      <h2 class="section-title">Client <span class="gradient-text">Testimonials</span></h2>
+    </div>
+    <div class="testimonial-grid">
+      <div class="testimonial-card scroll-reveal">
+        <p>"AMI Bio Fuels briquettes have been a game-changer for our furnace operations. Consistent calorific value, low ash, and reliable delivery make them our preferred fuel supplier."</p>
+        <div class="testimonial-author"><div class="ta-avatar">R</div><div><div class="ta-name">Rajesh Mohanty</div><div class="ta-role">Plant Manager, Steel Manufacturing</div></div></div>
+      </div>
+      <div class="testimonial-card scroll-reveal">
+        <p>"Switching from coal to AMI briquettes reduced our fuel costs by 18% while meeting our sustainability targets. The quality and supply consistency is exceptional."</p>
+        <div class="testimonial-author"><div class="ta-avatar">S</div><div><div class="ta-name">Sunita Panda</div><div class="ta-role">Procurement Head, Industrial Firm</div></div></div>
+      </div>
+      <div class="testimonial-card scroll-reveal">
+        <p>"The Ami Group's reputation for quality in lancing pipes extends perfectly to their bio-fuel products. A trusted partner for over a decade across multiple product lines."</p>
+        <div class="testimonial-author"><div class="ta-avatar">A</div><div><div class="ta-name">Arvind Singh</div><div class="ta-role">Director, Ferro Alloy Plant</div></div></div>
+      </div>
+      <div class="testimonial-card scroll-reveal">
+        <p>"Excellent export documentation support and product quality. We have been sourcing from AMI for our operations in Southeast Asia and the experience has been seamless."</p>
+        <div class="testimonial-author"><div class="ta-avatar">K</div><div><div class="ta-name">Kenji Watanabe</div><div class="ta-role">Import Manager, SE Asia Operations</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section scroll-reveal">
+  <div class="cta-bg"><img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=1400&q=70" alt="Energy" /><div class="cta-overlay"></div></div>
+  <div class="container"><div class="cta-content">
+    <h2>Become Our <span class="gradient-text">Next Client</span></h2>
+    <p>Join India's leading industrial companies who trust AMI Bio Fuels for sustainable energy solutions.</p>
+    <div class="cta-actions"><a href="contact.html" class="btn-primary">Start a Conversation</a><a href="products.html" class="btn-ghost">View Products</a></div>
+  </div></div>
+</section>
+
+<div id="footer"></div>
+<button id="backToTop">↑</button>
+<script src="script.js"></script>
+<script>
+  // Load Header
+  fetch('global/header.html')
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById('header').innerHTML = data;
+    });
+
+  // Load Footer
+  fetch('global/footer.html')
+    .then(res => res.text())
+    .then(data => {
+      document.getElementById('footer').innerHTML = data;
+    });
+</script>
+</body>
+</html>
